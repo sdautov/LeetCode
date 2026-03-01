@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LeetCode.CSharp.Problems/LeetCode.CSharp.Problems.csproj" />
+  <Project Path="LeetCode.CSharp.Tests/LeetCode.CSharp.Tests.csproj" Id="b9894aa4-f8a8-4f97-b020-ea8bee5639a4" />
+</Solution>
